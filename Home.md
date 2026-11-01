@@ -8,3 +8,5 @@ Getting started with AutoBrowser is easy just download it [here](https://ioposts
 # The Wiki is unfinished so to learn more visit the website at: 
 
 `https://ioposts.farleyengineeredsolutions.com/auto/`
+
+<h1>HTML Test</h1>
