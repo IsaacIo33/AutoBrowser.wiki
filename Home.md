@@ -7,3 +7,4 @@ Getting started with AutoBrowser is easy just download it <a href="https://iopos
 <h1> The Wiki is unfinished so to learn more visit the website at: </h1>
 
 <pre>https://ioposts.farleyengineeredsolutions.com/auto/</pre>
+
