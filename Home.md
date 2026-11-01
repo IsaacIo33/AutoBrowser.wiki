@@ -1,5 +1,5 @@
 # Welcome to the AutoBrowser Wiki!
-__AutoBrowser is a fast Web Browser for Microsoft Windows and Linux. AutoBrowser offers many useful features as shown in the features page.
+____AutoBrowser is a fast Web Browser for Microsoft Windows and Linux. AutoBrowser offers many useful features as shown in the features page.
 
 ### AutoBrowser has many useful Features including but not limited to Reading Mode, Extra Developer Tools and Google ?udm=14 NO AI as the default Search Engine.
 
