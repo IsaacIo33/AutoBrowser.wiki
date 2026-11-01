@@ -5,6 +5,6 @@ _AutoBrowser is a fast Web Browser for Microsoft Windows and Linux. AutoBrowser 
 
 Getting started with AutoBrowser is easy just download it [here](https://ioposts.farleyengineeredsolutions.com/auto/download.html).
 
-# The Wiki is unfinished so too learn more visit the website at: 
+# The Wiki is unfinished so to learn more visit the website at: 
 
 `https://ioposts.farleyengineeredsolutions.com/auto/`
