@@ -5,14 +5,14 @@
 
 <h3>List of Features</h3>
 
-Tabs
-Sidebar
-Sidebar pages
-Developer Tools
-Multi line JS runner.
-Multi line CSS inserter.
-Customizable
-Wikipedia in sidebar
-Reading mode
-Website printing
+Tabs<br>
+Sidebar<br>
+Sidebar pages<br>
+Developer Tools<br>
+Multi line JS runner.<br>
+Multi line CSS inserter.<br>
+Customizable<br>
+Wikipedia in sidebar<br>
+Reading mode<br>
+Website printing<br>
 NO AI ?udm=14 Google as default.
