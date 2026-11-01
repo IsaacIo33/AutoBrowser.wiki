@@ -8,4 +8,3 @@ Getting started with AutoBrowser is easy just download it <a href="https://iopos
 
 <pre>https://ioposts.farleyengineeredsolutions.com/auto/</pre>
 
-<a href="https://github.com/IsaacIo33/AutoBrowser/wiki/Todo-List">Todo List</a>
