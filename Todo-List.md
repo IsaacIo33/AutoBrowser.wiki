@@ -1,6 +1,7 @@
 <h1>Todo List for AutoBrowser:</h1>
 
 <ul>
+<li>Start working on AutoBrowser 11-2-26 again.</li>
 <li>Add &lt;br&gt;(s) to the bottom of Settings.</li>
 <li>Add an Easy way to open Local Files</li>
 </ul>
