@@ -4,6 +4,8 @@
 
 <ul>
 <li>Code AutoBrowser</li>
+<li>Add a Add Sidebar Mini Browser.</li>
+<li>Add Close current tab button to Settings.</li>
 </ul>
 
 <h3>Finished:</h3>
