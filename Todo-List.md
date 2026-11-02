@@ -4,6 +4,7 @@
 
 <ul>
 <li>Code AutoBrowser</li>
+<li>Remove the Sidebar Mini Browser section from Settings.</li>
 </ul>
 
 <h3>Finished:</h3>
