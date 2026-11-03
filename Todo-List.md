@@ -4,8 +4,6 @@
 
 <ul>
 <li>Code AutoBrowser</li>
-<li>Remove the Sidebar Mini Browser section from Settings.</li>
-<li>Change Update function interval time from 1 to 100.</li>
 </ul>
 
 <h3>Maybe:</h3>
@@ -14,11 +12,18 @@
 <li>Add link to AutoBrowser discussions on Main Website.</li>
 </ul>
 
-<h3>Finished:</h3>
+<h3>Finished recently:</h3>
 
 <ul>
+<li>Remove the Sidebar Mini Browser section from Settings.</li>
+<li>Change Update function interval time from 1 to 100.</li>
 <li>Update AutoBrowser screenshot on Website. (11-3-26)</li>
 <li>Publish new Update of AutoBrowser on 11-3-26. (11-3-26)</li>
+</ul>
+
+<h3>Finished a while ago:</h3>
+
+<ul>
 <li>Start working on AutoBrowser 11-2-26 again.</li>
 <li>Add &lt;br&gt;(s) to the bottom of Settings.</li>
 <li>Add an Easy way to open Local Files</li>
