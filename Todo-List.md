@@ -4,6 +4,13 @@
 
 <ul>
 <li>Code AutoBrowser</li>
+<li>Update AutoBrowser screenshot on Website.</li>
+<li>Publish new Update of AutoBrowser on 11-3-26.</li>
+</ul>
+
+<h3>Maybe:</h3>
+
+<ul>
 <li>Remove the Sidebar Mini Browser section from Settings.</li>
 </ul>
 
