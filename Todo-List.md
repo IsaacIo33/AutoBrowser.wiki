@@ -6,7 +6,7 @@
 <li>Code AutoBrowser</li>
 <li>Update AutoBrowser screenshot on Website.</li>
 <li>Publish new Update of AutoBrowser on 11-3-26.</li>
-<li>Add link to AutoBrowser discussions to Main Website.</li>
+<li>Add link to AutoBrowser discussions on Main Website.</li>
 </ul>
 
 <h3>Maybe:</h3>
