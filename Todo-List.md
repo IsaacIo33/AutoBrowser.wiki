@@ -4,7 +4,6 @@
 
 <ul>
 <li>Code AutoBrowser</li>
-<li>Add link to AutoBrowser discussions on Main Website.</li>
 <li>Remove the Sidebar Mini Browser section from Settings.</li>
 <li>Change Update function interval time from 1 to 100.</li>
 </ul>
@@ -12,7 +11,7 @@
 <h3>Maybe:</h3>
 
 <ul>
-<li>Nothing</li>
+<li>Add link to AutoBrowser discussions on Main Website.</li>
 </ul>
 
 <h3>Finished:</h3>
