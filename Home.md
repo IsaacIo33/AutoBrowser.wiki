@@ -9,3 +9,9 @@ Getting started with AutoBrowser is easy just download it <a href="https://iopos
 
 <pre>https://ioposts.farleyengineeredsolutions.com/auto/</pre>
 
+<p>You may also learn more if you check the AutoBrowser Discussions at:</p>
+
+<pre>
+https://github.com/IsaacIo33/AutoBrowser/discussions
+</pre>
+
