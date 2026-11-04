@@ -4,6 +4,7 @@
 
 <ul>
 <li>Code AutoBrowser</li>
+<li>Make data save with Cookies.</li>
 </ul>
 
 <h3>Maybe:</h3>
