@@ -7,3 +7,7 @@ Once settings is open you can change your Theme Color under Theme Color and Cust
 You can click a Toggle button in Settings to Toggle the thing that the button lists.
 
 The bottom of Settings includes Information about AutoBrowser including the logo and current version that the user is running.
+
+Change your search engine with the search engine dropdown menu, or type a custom search URL in the box below. I.E. "https://google.com/search?q=".
+
+Change your default homepage by typing in a URL in the Set Home Page input box to your desired webpage.
