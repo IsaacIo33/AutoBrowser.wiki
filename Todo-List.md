@@ -4,7 +4,6 @@
 
 <ul>
 <li>Code AutoBrowser</li>
-<li>Make data save with Cookies.</li>
 </ul>
 
 <h3>Maybe:</h3>
@@ -21,6 +20,7 @@
 <li>Change Update function interval time from 1 to 100.</li>
 <li>Update AutoBrowser screenshot on Website. (11-3-26)</li>
 <li>Publish new Update of AutoBrowser on 11-3-26. (11-3-26)</li>
+<li>Make data save with Cookies.</li>
 </ul>
 
 <h3>Finished a while ago:</h3>
