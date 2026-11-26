@@ -6,7 +6,7 @@
 
 <img width="618" height="73" alt="image" src="https://github.com/user-attachments/assets/fa42a2c5-8b39-4752-aad1-d230a87b9b27" />
 
-<p>The Address bar appears on the same row as the Tabs but on the other side of the Tab Bar<sup>1</sup>:</p>
+<p>The Address bar appears on the next row below the tabs<sup>1</sup>:</p>
 
 <img width="367" height="72" alt="image" src="https://github.com/user-attachments/assets/6a4467a0-ab26-4633-a3ec-8277b9923139" />
 
@@ -21,7 +21,9 @@
 
 <hr>
 
-<p><sup>1</sup> (The Tab Bar) is the bar on the top of AutoBrowser which has the New Tab button, Tabs and the Address Bar.</p>
+<p><sup>1</sup> (The Tab Bar) is the bar on the top of AutoBrowser which has the New Tab button and Tabs.</p>
+<p>The Address Bar is on the next line right below the tab bar (Like in Chrome).</p>
+
 
 <img width="1215" height="75" alt="image" src="https://github.com/user-attachments/assets/0e279f77-0da6-4b00-8750-d5836022ca7f" />
 
