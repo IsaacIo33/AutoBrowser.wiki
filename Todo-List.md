@@ -6,6 +6,8 @@
 <li>Code AutoBrowser</li>
 <li>Update Screenshot on Website.</li>
 <li>Make new tabs open on the left and not the right.</li>
+<li>Make tabs powered by Objects.</li>
+<li>Add tab groups.</li>
 </ul>
 
 <h3>Maybe:</h3>
