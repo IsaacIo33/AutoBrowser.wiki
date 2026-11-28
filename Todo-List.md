@@ -5,16 +5,14 @@
 <ul>
 <li>Code AutoBrowser</li>
 <li>Update Screenshot on Website.</li>
-<li>Make new tabs open on the right and not the left.</li>
-<li>Make tabs powered by Objects.</li>
-<li>Add tab groups.</li>
+
 </ul>
 
 <h3>Maybe:</h3>
 
 <ul>
 <li>Add link to AutoBrowser discussions on Main Website.</li>
-<li>Move the AutoBrowser website to GitHub Pages.</li>
+
 </ul>
 
 
@@ -27,12 +25,17 @@
 <h3>Finished recently:</h3>
 
 <ul>
-<li>Add a notepad feature</li>
+
+<li>Make new tabs open on the right and not the left.</li>
+<li>Make tabs powered by Objects.</li>
+<li>Add tab groups.</li>
+<li>Move the AutoBrowser website to GitHub Pages.</li>
 </ul>
 
 <h3>Finished a while ago:</h3>
 
 <ul>
+<li>Add a notepad feature</li>
 <li>Start working on AutoBrowser 11-2-26 again.</li>
 <li>Add &lt;br&gt;(s) to the bottom of Settings.</li>
 <li>Add an Easy way to open Local Files</li>
