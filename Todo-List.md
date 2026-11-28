@@ -14,8 +14,14 @@
 
 <ul>
 <li>Add link to AutoBrowser discussions on Main Website.</li>
-<li>Make tab titles go in the center if the website has no favicon.</li>
 <li>Move the AutoBrowser website to GitHub Pages.</li>
+</ul>
+
+
+<h3>Finished?</h3>
+
+<ul>
+<li>Make tab titles go in the center if the website has no favicon.</li>
 </ul>
 
 <h3>Finished recently:</h3>
