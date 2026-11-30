@@ -19,13 +19,13 @@
 <h3>Finished?</h3>
 
 <ul>
-<li>Make tab titles go in the center if the website has no favicon.</li>
+
 </ul>
 
 <h3>Finished recently:</h3>
 
 <ul>
-
+<li>Make tab titles go in the left if the website has no favicon.</li>
 <li>Make new tabs open on the right and not the left.</li>
 <li>Make tabs powered by Objects.</li>
 <li>Add tab groups.</li>
