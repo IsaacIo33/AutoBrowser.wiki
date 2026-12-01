@@ -5,7 +5,7 @@
 <ul>
 <li>Code AutoBrowser</li>
 <li>Update Screenshot on Website.</li>
-
+<li>Make a AutoBrowser updater app.</li>
 </ul>
 
 <h3>Maybe:</h3>
