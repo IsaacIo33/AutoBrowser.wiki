@@ -5,7 +5,7 @@
 <ul>
 <li>Code AutoBrowser</li>
 <li>Update Screenshot on Website.</li>
-<li>Make a AutoBrowser updater app.</li>
+<li>Change the Search Engine.</li>
 </ul>
 
 <h3>Maybe:</h3>
@@ -45,4 +45,10 @@
 <li>Update AutoBrowser screenshot on Website. (11-3-26)</li>
 <li>Publish new Update of AutoBrowser on 11-3-26. (11-3-26)</li>
 <li>Make data save with Cookies.</li>
+</ul>
+
+<h3>Canceled</h3>
+
+<ul>
+<li>Make a AutoBrowser updater app.</li>
 </ul>
