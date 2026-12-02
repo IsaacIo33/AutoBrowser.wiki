@@ -15,4 +15,9 @@ Customizable<br>
 Wikipedia in sidebar<br>
 Reading mode<br>
 Website printing<br>
-NO AI ?udm=14 Google as default.
+NO AI ?udm=14 Google as default.<br>
+Custom volume and zoom controls<br>
+Notes app<br>
+Tab Groups<br>
+
+
