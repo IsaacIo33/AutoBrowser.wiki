@@ -6,6 +6,7 @@
 <li>Code AutoBrowser</li>
 <li>Update Screenshot on Website.</li>
 <li>Change the Search Engine.</li>
+<li>Add the option to make your previous session tabs open or only open a homepage new tab.</li>
 </ul>
 
 <h3>Maybe:</h3>
