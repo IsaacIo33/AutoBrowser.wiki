@@ -5,14 +5,11 @@
 <ul>
 <li>Code AutoBrowser</li>
 <li>Update Screenshot on Website.</li>
-<li>Change the Search Engine.</li>
-<li>Add the option to make your previous session tabs open or only open a homepage new tab.</li>
 </ul>
 
 <h3>Maybe:</h3>
 
 <ul>
-<li>Add link to AutoBrowser discussions on Main Website.</li>
 
 </ul>
 
@@ -21,6 +18,7 @@
 
 <ul>
 
+<li>Add link to AutoBrowser discussions on Main Website.</li>
 </ul>
 
 <h3>Finished recently:</h3>
@@ -31,6 +29,8 @@
 <li>Make tabs powered by Objects.</li>
 <li>Add tab groups.</li>
 <li>Move the AutoBrowser website to GitHub Pages.</li>
+<li>Change the Search Engine.</li>
+<li>Add the option to make your previous session tabs open or only open a homepage new tab.</li>
 </ul>
 
 <h3>Finished a while ago:</h3>
