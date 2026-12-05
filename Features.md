@@ -15,7 +15,7 @@ Customizable<br>
 Wikipedia in sidebar<br>
 Reading mode<br>
 Website printing<br>
-NO AI ?udm=14 Google as default.<br>
+Brave as default Search Engine.<br>
 Custom volume and zoom controls<br>
 Notes app<br>
 Tab Groups<br>
