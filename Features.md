@@ -19,5 +19,7 @@ Brave as default Search Engine.<br>
 Custom volume and zoom controls<br>
 Notes app<br>
 Tab Groups<br>
+Encrypted Cloud sync<br>
+And much more to explore!<br>
 
 
