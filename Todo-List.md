@@ -17,16 +17,15 @@
 
 <ul>
 
-<li>Add link to AutoBrowser discussions on Main Website.</li>
+
 </ul>
 
 <h3>Finished recently:</h3>
 
 <ul>
-<li>Make new tabs open on the right and not the left.</li>
-<li>Change the Search Engine.</li>
 <li>Add the option to make your previous session tabs open or only open a homepage new tab.</li>
 <li>Update Screenshot on Website.</li>
+<li>Add link to AutoBrowser discussions on Main Website.</li>
 </ul>
 
 <h3>Finished a while ago:</h3>
@@ -35,9 +34,9 @@
 <li>Make tab titles go in the left if the website has no favicon.</li>
 <li>Make tabs powered by Objects.</li>
 <li>Add tab groups.</li>
-<li>Move the AutoBrowser website to GitHub Pages.</li>
 <li>Add a notepad feature</li>
-<li>Start working on AutoBrowser 11-2-26 again.</li>
+<li>Make new tabs open on the right and not the left.</li>
+<li>Change the Search Engine.</li>
 </ul>
 
 
@@ -45,6 +44,8 @@
 <h3>Finished long ago:</h3>
 
 <ul>
+<li>Move the AutoBrowser website to GitHub Pages.</li>
+<li>Start working on AutoBrowser 11-2-26 again.</li>
 <li>Add &lt;br&gt;(s) to the bottom of Settings.</li>
 <li>Change Update function interval time from 1 to 100.</li>
 <li>Update AutoBrowser screenshot on Website. (11-3-26)</li>
